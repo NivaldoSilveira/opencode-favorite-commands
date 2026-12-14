@@ -1,0 +1,53 @@
+{
+  "name": "opencode-favorite-commands",
+  "version": "0.1.0",
+  "description": "Favorite OpenCode Desktop commands and fill them into the composer from a pill above the prompt",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nivaldo Silveira",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NivaldoSilveira/opencode-favorite-commands.git"
+  },
+  "homepage": "https://github.com/NivaldoSilveira/opencode-favorite-commands#readme",
+  "bugs": {
+    "url": "https://github.com/NivaldoSilveira/opencode-favorite-commands/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "favorites",
+    "slash-commands",
+    "commands",
+    "composer"
+  ],
+  "exports": {
+    ".": "./dist/index.js",
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.pt-BR.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "vite build && bun build src/index.ts --outfile dist/index.js --format esm --external @opencode/plugin",
+    "watch": "vite build --watch",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.4.5"
+  },
+  "peerDependencies": {
+    "effect": "^4.0.0"
+  },
+  "devDependencies": {
+    "effect": "4.1.0",
+    "solid-js": "^1.9.0",
+    "vite": "^7.0.0",
+    "vite-plugin-solid": "^2.11.0"
+  }
+}
