@@ -1,0 +1,13 @@
+id = "opencode-favorite-commands"
+name = "Favorite Commands"
+version = "0.2.0"
+contract = "1.14"
+description = "Pin your favorite slash commands above the OpenCode Desktop composer and fill them in with one click."
+entry = "init.js"
+license = "MIT"
+authors = ["Nivaldo Silveira"]
+homepage = "https://github.com/NivaldoSilveira/opencode-favorite-commands"
+
+[[stores]]
+name = "favorites"
+scope = "global"

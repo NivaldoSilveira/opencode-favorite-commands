@@ -5,6 +5,22 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.2.0] - 2026-12-17
+
+### Changed
+
+- **Breaking:** requires OpenCode Desktop **2.6.x or newer**. The GUI was rebuilt
+  on the new `plugin.toml` format (`gui/plugin.toml` + `gui/init.js`), because 2.6
+  dropped support for the legacy `.cjs` GUI bundle. It does not load on 2.5.
+- OpenCode 2.5 users should stay on `0.1.x`.
+- Manage favorites dialog restyled: title and description, search with the
+  **Favorites only (N)** checkbox on one row, one row per command with its
+  description, and a footer with the count and a **Close** button.
+
+### Removed
+
+- The legacy `dist/gui-experimental.cjs` bundle (kept in the `0.1.x` line).
+
 ## [0.1.0] - 2026-12-14
 
 ### Added
